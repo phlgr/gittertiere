@@ -1,7 +1,67 @@
 {
-  "fetchedAt": "2026-11-29T15:07:29.495Z",
-  "totalMagsReports": 388,
+  "fetchedAt": "2026-11-30T18:27:08.716Z",
+  "totalMagsReports": 417,
   "gittertiere": [
+    {
+      "uid": 5611,
+      "street": "Friedhofstraße 68",
+      "zipcode": "41236",
+      "neighborhood": "Rheydt",
+      "lat": 51.1709581,
+      "lng": 6.4510798,
+      "status": "In Arbeit",
+      "statusLabel": "Einfangversuch läuft",
+      "responsible": "MAGS",
+      "locationname": "Einkaufswagen",
+      "images": [
+        "/tickets/9adk63rw2ttb/attachment/k4mrr1xako4mwwsibs649n1iv7ta26"
+      ]
+    },
+    {
+      "uid": 5612,
+      "street": "Hauptstraße 224",
+      "zipcode": "41236",
+      "neighborhood": "Rheydt",
+      "lat": 51.1690439,
+      "lng": 6.4529196,
+      "status": "In Arbeit",
+      "statusLabel": "Einfangversuch läuft",
+      "responsible": "MAGS",
+      "locationname": "Einkaufswagen",
+      "images": [
+        "/tickets/yy3yba5ef63a/attachment/8ngx3cgcv9wcf5bpej5vaea2r7z30q"
+      ]
+    },
+    {
+      "uid": 5613,
+      "street": "Odenkirchener Straße 298",
+      "zipcode": "41236",
+      "neighborhood": "Rheydt",
+      "lat": 51.1544705,
+      "lng": 6.4498612,
+      "status": "In Arbeit",
+      "statusLabel": "Einfangversuch läuft",
+      "responsible": "MAGS",
+      "locationname": "Einkaufswagen",
+      "images": [
+        "/tickets/f2gra543c666/attachment/nzbw9rhe3ldd4kclf9kjq98kjcpqab"
+      ]
+    },
+    {
+      "uid": 5615,
+      "street": "Eisenbahnstraße 163",
+      "zipcode": "41239",
+      "neighborhood": "Mülfort",
+      "lat": 51.1545326,
+      "lng": 6.4310506,
+      "status": "In Arbeit",
+      "statusLabel": "Einfangversuch läuft",
+      "responsible": "MAGS",
+      "locationname": "Einkaufswagen",
+      "images": [
+        "/tickets/nz3e532tcpcz/attachment/b0qr44o7duae77myb5xyjed12iou43"
+      ]
+    },
     {
       "uid": 5594,
       "street": "Brucknerallee 193",
