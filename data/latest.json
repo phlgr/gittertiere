@@ -1,7 +1,22 @@
 {
-  "fetchedAt": "2026-11-30T18:27:08.716Z",
-  "totalMagsReports": 417,
+  "fetchedAt": "2026-12-02T01:18:52.027Z",
+  "totalMagsReports": 386,
   "gittertiere": [
+    {
+      "uid": 5644,
+      "street": "Pescher Straße 229",
+      "zipcode": "41065",
+      "neighborhood": "Lürrip / Hardterbroich",
+      "lat": 51.1947165,
+      "lng": 6.4567101,
+      "status": "In Arbeit",
+      "statusLabel": "Einfangversuch läuft",
+      "responsible": "MAGS",
+      "locationname": "Einkaufswagen",
+      "images": [
+        "/tickets/9y6kt4km7f4r/attachment/pqcbt7x8gcldoetgz3iamsp4it6ceb"
+      ]
+    },
     {
       "uid": 5611,
       "street": "Friedhofstraße 68",
@@ -91,6 +106,21 @@
       "images": [
         "/tickets/eya86k398f93/attachment/eqo5udbyz69o622ecpt92dezhgnlt0",
         "/tickets/eya86k398f93/attachment/zawareoahj42tj65fsee875qzxe9lf"
+      ]
+    },
+    {
+      "uid": 5643,
+      "street": "Stümgesgasse -",
+      "zipcode": "41236",
+      "neighborhood": "Rheydt",
+      "lat": 51.1692712,
+      "lng": 6.450536,
+      "status": "In Arbeit",
+      "statusLabel": "Einfangversuch läuft",
+      "responsible": "MAGS",
+      "locationname": "Einkaufswagen",
+      "images": [
+        "/tickets/pcc4eda2tmtm/attachment/mjjw8yfmlw40ncgb1c2g0hetut0ypc"
       ]
     },
     {
@@ -440,21 +470,6 @@
       ]
     },
     {
-      "uid": 5145,
-      "street": "Roermonder Straße 107",
-      "zipcode": "41068",
-      "neighborhood": "Uedding",
-      "lat": 51.1978451,
-      "lng": 6.4117088,
-      "status": "Gelöst",
-      "statusLabel": "Zurück im Gehege",
-      "responsible": "",
-      "locationname": "EKW Lidl",
-      "images": [
-        "/tickets/pdbkga9f2cpe/attachment/aj4zlyu4k9fo2vsfqkk7374flgl06f"
-      ]
-    },
-    {
       "uid": 5148,
       "street": "Berliner Straße  38",
       "zipcode": "41236",
@@ -467,83 +482,6 @@
       "locationname": "Einkaufswagen",
       "images": [
         "/tickets/6p6mweaedm72/attachment/3u2tzrvbdk1ookrxv373vpm5givocf"
-      ]
-    },
-    {
-      "uid": 5019,
-      "street": "Volksgartenstraße 124",
-      "zipcode": "41065",
-      "neighborhood": "Lürrip / Hardterbroich",
-      "lat": 51.1902172,
-      "lng": 6.4527965,
-      "status": "Gelöst",
-      "statusLabel": "Zurück im Gehege",
-      "responsible": "",
-      "locationname": "EKW Kaufland",
-      "images": [
-        "/tickets/zd4rr5gkgkkr/attachment/rpa0uj5i6588t2i3qh689pg9a8yujf",
-        "/tickets/zd4rr5gkgkkr/attachment/j2boqnikaz6ab44vw08j1hj86i0t80"
-      ]
-    },
-    {
-      "uid": 5020,
-      "street": "Karl-Kämpf-Allee 27",
-      "zipcode": "41065",
-      "neighborhood": "Lürrip / Hardterbroich",
-      "lat": 51.1928858,
-      "lng": 6.4501514,
-      "status": "Gelöst",
-      "statusLabel": "Zurück im Gehege",
-      "responsible": "",
-      "locationname": "EKW Kaufland",
-      "images": [
-        "/tickets/dcy6bep6nat3/attachment/9muim26nx9epzswwnzuhu3zs9qsou3",
-        "/tickets/dcy6bep6nat3/attachment/778ezd8s0g03mw477z0minl4c98esa"
-      ]
-    },
-    {
-      "uid": 5021,
-      "street": "Konstantinstraße 83",
-      "zipcode": "41238",
-      "neighborhood": "Giesenkirchen",
-      "lat": 51.157246,
-      "lng": 6.4833327,
-      "status": "Gelöst",
-      "statusLabel": "Zurück im Gehege",
-      "responsible": "",
-      "locationname": "EKW Rewe",
-      "images": [
-        "/tickets/9c9agky7da27/attachment/hfgj3556qmrbxsb3f4sgonxis19i4k",
-        "/tickets/9c9agky7da27/attachment/un2c0279u1dep5wrrzbu7mi7nur0m4"
-      ]
-    },
-    {
-      "uid": 5029,
-      "street": "Volksgartenstraße 128",
-      "zipcode": "41065",
-      "neighborhood": "Lürrip / Hardterbroich",
-      "lat": 51.1905167,
-      "lng": 6.4528329,
-      "status": "Gelöst",
-      "statusLabel": "Zurück im Gehege",
-      "responsible": "MAGS",
-      "locationname": "Einkaufswagen",
-      "images": []
-    },
-    {
-      "uid": 5037,
-      "street": "Carl-Diem-Straße 2",
-      "zipcode": "41065",
-      "neighborhood": "Lürrip / Hardterbroich",
-      "lat": 51.1914573,
-      "lng": 6.4637097,
-      "status": "Gelöst",
-      "statusLabel": "Zurück im Gehege",
-      "responsible": "",
-      "locationname": "EKW Netto",
-      "images": [
-        "/tickets/mndm55rne2dy/attachment/40cl7zxquvbzv6vciiixioyc21ptxu",
-        "/tickets/mndm55rne2dy/attachment/mtt8ts98hgpxcj726z2mej86agz5xb"
       ]
     },
     {
