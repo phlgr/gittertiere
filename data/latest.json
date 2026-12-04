@@ -1,7 +1,82 @@
 {
-  "fetchedAt": "2026-12-03T06:19:14.581Z",
-  "totalMagsReports": 377,
+  "fetchedAt": "2026-12-04T14:21:33.744Z",
+  "totalMagsReports": 307,
   "gittertiere": [
+    {
+      "uid": 5698,
+      "street": "Morr 82",
+      "zipcode": "41239",
+      "neighborhood": "Mülfort",
+      "lat": 51.1641724,
+      "lng": 6.4231494,
+      "status": "In Arbeit",
+      "statusLabel": "Einfangversuch läuft",
+      "responsible": "MAGS",
+      "locationname": "Einkaufswagen",
+      "images": [
+        "/tickets/p3eb9yk62w7w/attachment/scesntrbpvw1ede2e0d3wjetom3abg"
+      ]
+    },
+    {
+      "uid": 5695,
+      "street": "Mühlenstraße 118",
+      "zipcode": "41236",
+      "neighborhood": "Rheydt",
+      "lat": 51.1693065,
+      "lng": 6.4475458,
+      "status": "In Arbeit",
+      "statusLabel": "Einfangversuch läuft",
+      "responsible": "MAGS",
+      "locationname": "Einkaufswagen",
+      "images": [
+        "/tickets/p4kmz9w4ypm7/attachment/0512gz0winn5g7z1k34z2py7gbzpye"
+      ]
+    },
+    {
+      "uid": 5708,
+      "street": "Jahnplatz 10",
+      "zipcode": "41236",
+      "neighborhood": "Rheydt",
+      "lat": 51.1745697,
+      "lng": 6.4503022,
+      "status": "In Arbeit",
+      "statusLabel": "Einfangversuch läuft",
+      "responsible": "",
+      "locationname": "EKW",
+      "images": [
+        "/tickets/4pckyk9etkan/attachment/egrmsl65d5ig0mct7h2zl71vv1yggg"
+      ]
+    },
+    {
+      "uid": 5699,
+      "street": "Friedhofstraße 108",
+      "zipcode": "41236",
+      "neighborhood": "Rheydt",
+      "lat": 51.1715057,
+      "lng": 6.4527321,
+      "status": "In Arbeit",
+      "statusLabel": "Einfangversuch läuft",
+      "responsible": "MAGS",
+      "locationname": "Einkaufswagen",
+      "images": [
+        "/tickets/5zeycedcn4kk/attachment/lw4y1oie5o6te69xsh41xmi1plpvks"
+      ]
+    },
+    {
+      "uid": 5696,
+      "street": "Lürriper Straße 62",
+      "zipcode": "41065",
+      "neighborhood": "Lürrip / Hardterbroich",
+      "lat": 51.1950445,
+      "lng": 6.4489204,
+      "status": "In Arbeit",
+      "statusLabel": "Einfangversuch läuft",
+      "responsible": "MAGS",
+      "locationname": "Einkaufswagen",
+      "images": [
+        "/tickets/y4farwr6w3n8/attachment/ecb8o8xfgh0zlpus4cs6ezazjurknu"
+      ]
+    },
     {
       "uid": 5644,
       "street": "Pescher Straße 229",
@@ -78,6 +153,21 @@
       ]
     },
     {
+      "uid": 5593,
+      "street": "Brucknerallee 193",
+      "zipcode": "41236",
+      "neighborhood": "Rheydt",
+      "lat": 51.1764264,
+      "lng": 6.4422679,
+      "status": "In Arbeit",
+      "statusLabel": "Einfangversuch läuft",
+      "responsible": "MAGS",
+      "locationname": "Einkaufswagen",
+      "images": [
+        "/tickets/8z6pmdfm5m69/attachment/co3dqq3i0kj624b2g8qh85fnj6wgdx"
+      ]
+    },
+    {
       "uid": 5594,
       "street": "Brucknerallee 193",
       "zipcode": "41236",
@@ -151,21 +241,6 @@
       "locationname": "Einkaufswagen",
       "images": [
         "/tickets/m7k6wcafk3f2/attachment/amafnq1o0y17eqphpq1bfjfj3pmzht"
-      ]
-    },
-    {
-      "uid": 5595,
-      "street": "Keplerstraße 113",
-      "zipcode": "41236",
-      "neighborhood": "Rheydt",
-      "lat": 51.1626749,
-      "lng": 6.4550506,
-      "status": "In Arbeit",
-      "statusLabel": "Einfangversuch läuft",
-      "responsible": "MAGS",
-      "locationname": "Einkaufswagen",
-      "images": [
-        "/tickets/2gagztzr3rpd/attachment/4xhmywpd01eld08kame0ewhllqk5jd"
       ]
     },
     {
@@ -485,18 +560,18 @@
       ]
     },
     {
-      "uid": 5593,
-      "street": "Brucknerallee 193",
+      "uid": 5697,
+      "street": "Koblenzer Straße 1",
       "zipcode": "41236",
       "neighborhood": "Rheydt",
-      "lat": 51.1764264,
-      "lng": 6.4422679,
+      "lat": 51.1615689,
+      "lng": 6.4514744,
       "status": "Gelöst",
       "statusLabel": "Zurück im Gehege",
       "responsible": "MAGS",
       "locationname": "Einkaufswagen",
       "images": [
-        "/tickets/73ymfebrzz8m/attachment/iu4yq0y094v4dq3ch1ie0wpapmmuyh"
+        "/tickets/5g8z979bdbdn/attachment/irikividsk0jiagg9il2xha5bp2wsc"
       ]
     },
     {
@@ -511,7 +586,22 @@
       "responsible": "MAGS",
       "locationname": "Einkaufswagen",
       "images": [
-        "/tickets/yetgc927f52d/attachment/410zxrk19jlkddwiqvxmkdtgteg8ip"
+        "/tickets/fwazfmrpk52d/attachment/fsx98pmy74qhuhwp6gopfdn1g8wvbo"
+      ]
+    },
+    {
+      "uid": 5595,
+      "street": "Keplerstraße 113",
+      "zipcode": "41236",
+      "neighborhood": "Rheydt",
+      "lat": 51.1626749,
+      "lng": 6.4550506,
+      "status": "Gelöst",
+      "statusLabel": "Zurück im Gehege",
+      "responsible": "MAGS",
+      "locationname": "Einkaufswagen",
+      "images": [
+        "/tickets/5n69pfc58222/attachment/b3d8n05br0g1afk0rjcne1h6tuk2fr"
       ]
     }
   ]
