@@ -1,7 +1,22 @@
 {
-  "fetchedAt": "2026-12-07T18:32:46.229Z",
-  "totalMagsReports": 288,
+  "fetchedAt": "2026-12-08T17:42:44.864Z",
+  "totalMagsReports": 282,
   "gittertiere": [
+    {
+      "uid": 5745,
+      "street": "Bachstraße 32",
+      "zipcode": "41239",
+      "neighborhood": "Mülfort",
+      "lat": 51.1663279,
+      "lng": 6.4383532,
+      "status": "In Arbeit",
+      "statusLabel": "Einfangversuch läuft",
+      "responsible": "MAGS",
+      "locationname": "Einkaufswagen",
+      "images": [
+        "/tickets/5cte8r2wtzwa/attachment/qtwgmplds9jc9pe2f1b0s1ebijbom6"
+      ]
+    },
     {
       "uid": 5698,
       "street": "Morr 82",
@@ -30,6 +45,21 @@
       "locationname": "Einkaufswagen",
       "images": [
         "/tickets/dt83c7pb3bg9/attachment/54sdh8vql14d39d27f3drj90dui1ro"
+      ]
+    },
+    {
+      "uid": 5748,
+      "street": "Roermonder Straße 146",
+      "zipcode": "41068",
+      "neighborhood": "Uedding",
+      "lat": 51.1979621,
+      "lng": 6.4093291,
+      "status": "In Arbeit",
+      "statusLabel": "Einfangversuch läuft",
+      "responsible": "MAGS",
+      "locationname": "Einkaufswagen",
+      "images": [
+        "/tickets/2m47zzd5g8t5/attachment/15kzmmwbqe1ruzcqzqncitht0amich"
       ]
     },
     {
@@ -514,49 +544,6 @@
       "locationname": "Einkaufswagen",
       "images": [
         "/tickets/5bmgrfnd8tcb/attachment/e8ar63aq06x3f7dhtry2i1zj2urmhu"
-      ]
-    },
-    {
-      "uid": 5274,
-      "street": "Pötterstraße  36",
-      "zipcode": "41236",
-      "neighborhood": "Rheydt",
-      "lat": 51.1717608,
-      "lng": 6.4516354,
-      "status": "Gelöst",
-      "statusLabel": "Zurück im Gehege",
-      "responsible": "MAGS",
-      "locationname": "Einkaufswagen",
-      "images": []
-    },
-    {
-      "uid": 5136,
-      "street": "Konstantinstraße 120",
-      "zipcode": "41238",
-      "neighborhood": "Giesenkirchen",
-      "lat": 51.1561511,
-      "lng": 6.4849357,
-      "status": "Gelöst",
-      "statusLabel": "Zurück im Gehege",
-      "responsible": "",
-      "locationname": "EKW Rewe",
-      "images": [
-        "/tickets/mgbwerdprmkb/attachment/3x2nceeoaox29w8hf33ejrhrm60qgk"
-      ]
-    },
-    {
-      "uid": 5148,
-      "street": "Berliner Straße  38",
-      "zipcode": "41236",
-      "neighborhood": "Rheydt",
-      "lat": 51.1571384,
-      "lng": 6.4444054,
-      "status": "Gelöst",
-      "statusLabel": "Zurück im Gehege",
-      "responsible": "MAGS",
-      "locationname": "Einkaufswagen",
-      "images": [
-        "/tickets/6p6mweaedm72/attachment/3u2tzrvbdk1ookrxv373vpm5givocf"
       ]
     },
     {
