@@ -12596,5 +12596,59 @@
         "geloest": 1
       }
     }
+  },
+  {
+    "date": "2026-12-09",
+    "total": 40,
+    "neu": 0,
+    "inArbeit": 24,
+    "geloest": 16,
+    "totalMagsReports": 260,
+    "newSightings": 0,
+    "removed": 0,
+    "byNeighborhood": {
+      "Mülfort": {
+        "total": 3,
+        "neu": 0,
+        "inArbeit": 3,
+        "geloest": 0
+      },
+      "Uedding": {
+        "total": 1,
+        "neu": 0,
+        "inArbeit": 1,
+        "geloest": 0
+      },
+      "Rheydt": {
+        "total": 23,
+        "neu": 0,
+        "inArbeit": 16,
+        "geloest": 7
+      },
+      "Lürrip / Hardterbroich": {
+        "total": 10,
+        "neu": 0,
+        "inArbeit": 3,
+        "geloest": 7
+      },
+      "Giesenkirchen": {
+        "total": 1,
+        "neu": 0,
+        "inArbeit": 1,
+        "geloest": 0
+      },
+      "Wickrath": {
+        "total": 1,
+        "neu": 0,
+        "inArbeit": 0,
+        "geloest": 1
+      },
+      "Stadtmitte": {
+        "total": 1,
+        "neu": 0,
+        "inArbeit": 0,
+        "geloest": 1
+      }
+    }
   }
 ]
