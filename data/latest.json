@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-10T21:59:07.364Z",
+  "fetchedAt": "2026-12-11T22:55:03.320Z",
   "totalMagsReports": 265,
   "gittertiere": [
     {
@@ -64,21 +64,6 @@
       ]
     },
     {
-      "uid": 5697,
-      "street": "Koblenzer Straße 1",
-      "zipcode": "41236",
-      "neighborhood": "Rheydt",
-      "lat": 51.1615689,
-      "lng": 6.4514744,
-      "status": "In Arbeit",
-      "statusLabel": "Einfangversuch läuft",
-      "responsible": "MAGS",
-      "locationname": "Einkaufswagen",
-      "images": [
-        "/tickets/dt83c7pb3bg9/attachment/54sdh8vql14d39d27f3drj90dui1ro"
-      ]
-    },
-    {
       "uid": 5748,
       "street": "Roermonder Straße 146",
       "zipcode": "41068",
@@ -136,6 +121,21 @@
       "locationname": "Einkaufswagen",
       "images": [
         "/tickets/5zeycedcn4kk/attachment/lw4y1oie5o6te69xsh41xmi1plpvks"
+      ]
+    },
+    {
+      "uid": 5696,
+      "street": "Lürriper Straße 62",
+      "zipcode": "41065",
+      "neighborhood": "Lürrip / Hardterbroich",
+      "lat": 51.1950445,
+      "lng": 6.4489204,
+      "status": "In Arbeit",
+      "statusLabel": "Einfangversuch läuft",
+      "responsible": "MAGS",
+      "locationname": "Einkaufswagen",
+      "images": [
+        "/tickets/y4farwr6w3n8/attachment/ecb8o8xfgh0zlpus4cs6ezazjurknu"
       ]
     },
     {
@@ -229,6 +229,21 @@
       ]
     },
     {
+      "uid": 5593,
+      "street": "Brucknerallee 193",
+      "zipcode": "41236",
+      "neighborhood": "Rheydt",
+      "lat": 51.1764264,
+      "lng": 6.4422679,
+      "status": "Gelöst",
+      "statusLabel": "Zurück im Gehege",
+      "responsible": "MAGS",
+      "locationname": "Einkaufswagen",
+      "images": [
+        "/tickets/75c393t884tz/attachment/3068bk5h0a8yfa8gxtg6qlvice59rs"
+      ]
+    },
+    {
       "uid": 5590,
       "street": "Wilhelm-Strauß-Straße 87",
       "zipcode": "41236",
@@ -287,21 +302,6 @@
       "locationname": "Einkaufswagen",
       "images": [
         "/tickets/m7k6wcafk3f2/attachment/amafnq1o0y17eqphpq1bfjfj3pmzht"
-      ]
-    },
-    {
-      "uid": 5595,
-      "street": "Keplerstraße 113",
-      "zipcode": "41236",
-      "neighborhood": "Rheydt",
-      "lat": 51.1626749,
-      "lng": 6.4550506,
-      "status": "Gelöst",
-      "statusLabel": "Zurück im Gehege",
-      "responsible": "MAGS",
-      "locationname": "Einkaufswagen",
-      "images": [
-        "/tickets/2gagztzr3rpd/attachment/4xhmywpd01eld08kame0ewhllqk5jd"
       ]
     },
     {
@@ -578,33 +578,18 @@
       ]
     },
     {
-      "uid": 5696,
-      "street": "Lürriper Straße 62",
-      "zipcode": "41065",
-      "neighborhood": "Lürrip / Hardterbroich",
-      "lat": 51.1950445,
-      "lng": 6.4489204,
-      "status": "Gelöst",
-      "statusLabel": "Zurück im Gehege",
-      "responsible": "MAGS",
-      "locationname": "Einkaufswagen",
-      "images": [
-        "/tickets/fgp44f8gwpaw/attachment/e76xinatp5mk2wk2lupcc4nhet7gdm"
-      ]
-    },
-    {
-      "uid": 5593,
-      "street": "Brucknerallee 193",
+      "uid": 5697,
+      "street": "Koblenzer Straße 1",
       "zipcode": "41236",
       "neighborhood": "Rheydt",
-      "lat": 51.1764264,
-      "lng": 6.4422679,
+      "lat": 51.1615689,
+      "lng": 6.4514744,
       "status": "Gelöst",
       "statusLabel": "Zurück im Gehege",
       "responsible": "MAGS",
       "locationname": "Einkaufswagen",
       "images": [
-        "/tickets/73ymfebrzz8m/attachment/iu4yq0y094v4dq3ch1ie0wpapmmuyh"
+        "/tickets/5g8z979bdbdn/attachment/irikividsk0jiagg9il2xha5bp2wsc"
       ]
     },
     {
@@ -619,7 +604,22 @@
       "responsible": "MAGS",
       "locationname": "Einkaufswagen",
       "images": [
-        "/tickets/yetgc927f52d/attachment/410zxrk19jlkddwiqvxmkdtgteg8ip"
+        "/tickets/fwazfmrpk52d/attachment/fsx98pmy74qhuhwp6gopfdn1g8wvbo"
+      ]
+    },
+    {
+      "uid": 5595,
+      "street": "Keplerstraße 113",
+      "zipcode": "41236",
+      "neighborhood": "Rheydt",
+      "lat": 51.1626749,
+      "lng": 6.4550506,
+      "status": "Gelöst",
+      "statusLabel": "Zurück im Gehege",
+      "responsible": "MAGS",
+      "locationname": "Einkaufswagen",
+      "images": [
+        "/tickets/5n69pfc58222/attachment/b3d8n05br0g1afk0rjcne1h6tuk2fr"
       ]
     }
   ]
