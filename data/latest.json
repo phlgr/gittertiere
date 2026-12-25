@@ -1,7 +1,22 @@
 {
-  "fetchedAt": "2026-12-24T13:17:52.161Z",
-  "totalMagsReports": 211,
+  "fetchedAt": "2026-12-25T13:06:58.478Z",
+  "totalMagsReports": 194,
   "gittertiere": [
+    {
+      "uid": 5697,
+      "street": "Koblenzer Straße 1",
+      "zipcode": "41236",
+      "neighborhood": "Rheydt",
+      "lat": 51.1615689,
+      "lng": 6.4514744,
+      "status": "In Arbeit",
+      "statusLabel": "Einfangversuch läuft",
+      "responsible": "MAGS",
+      "locationname": "Einkaufswagen",
+      "images": [
+        "/tickets/frnnb5t5ecw4/attachment/llc4ychn6pomkadhnqet6hcaftq50y"
+      ]
+    },
     {
       "uid": 5875,
       "street": "Brucknerallee 206",
@@ -200,21 +215,6 @@
       ]
     },
     {
-      "uid": 5696,
-      "street": "Lürriper Straße 62",
-      "zipcode": "41065",
-      "neighborhood": "Lürrip / Hardterbroich",
-      "lat": 51.1950445,
-      "lng": 6.4489204,
-      "status": "Gelöst",
-      "statusLabel": "Zurück im Gehege",
-      "responsible": "MAGS",
-      "locationname": "Einkaufswagen",
-      "images": [
-        "/tickets/y4farwr6w3n8/attachment/ecb8o8xfgh0zlpus4cs6ezazjurknu"
-      ]
-    },
-    {
       "uid": 5611,
       "street": "Friedhofstraße 68",
       "zipcode": "41236",
@@ -275,18 +275,18 @@
       ]
     },
     {
-      "uid": 5697,
-      "street": "Koblenzer Straße 1",
-      "zipcode": "41236",
-      "neighborhood": "Rheydt",
-      "lat": 51.1615689,
-      "lng": 6.4514744,
+      "uid": 5696,
+      "street": "Lürriper Straße 62",
+      "zipcode": "41065",
+      "neighborhood": "Lürrip / Hardterbroich",
+      "lat": 51.1950445,
+      "lng": 6.4489204,
       "status": "Gelöst",
       "statusLabel": "Zurück im Gehege",
       "responsible": "MAGS",
       "locationname": "Einkaufswagen",
       "images": [
-        "/tickets/5g8z979bdbdn/attachment/irikividsk0jiagg9il2xha5bp2wsc"
+        "/tickets/fgp44f8gwpaw/attachment/e76xinatp5mk2wk2lupcc4nhet7gdm"
       ]
     },
     {
@@ -301,7 +301,7 @@
       "responsible": "MAGS",
       "locationname": "Einkaufswagen",
       "images": [
-        "/tickets/fwazfmrpk52d/attachment/fsx98pmy74qhuhwp6gopfdn1g8wvbo"
+        "/tickets/yetgc927f52d/attachment/410zxrk19jlkddwiqvxmkdtgteg8ip"
       ]
     }
   ]
