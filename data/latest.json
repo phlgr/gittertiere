@@ -1,7 +1,20 @@
 {
-  "fetchedAt": "2026-12-27T12:42:57.844Z",
-  "totalMagsReports": 194,
+  "fetchedAt": "2026-12-28T15:39:52.747Z",
+  "totalMagsReports": 170,
   "gittertiere": [
+    {
+      "uid": 5953,
+      "street": "Carl-Diem-Straße -",
+      "zipcode": "41065",
+      "neighborhood": "Lürrip / Hardterbroich",
+      "lat": 51.1904125,
+      "lng": 6.4651515,
+      "status": "In Arbeit",
+      "statusLabel": "Einfangversuch läuft",
+      "responsible": "MAGS",
+      "locationname": "Einkaufswagen",
+      "images": []
+    },
     {
       "uid": 5875,
       "street": "Brucknerallee 206",
@@ -85,8 +98,8 @@
       "neighborhood": "Stadtmitte",
       "lat": 51.2015227,
       "lng": 6.4454023,
-      "status": "In Arbeit",
-      "statusLabel": "Einfangversuch läuft",
+      "status": "Gelöst",
+      "statusLabel": "Zurück im Gehege",
       "responsible": "MAGS",
       "locationname": "Einkaufswagen",
       "images": [
@@ -100,8 +113,8 @@
       "neighborhood": "Lürrip / Hardterbroich",
       "lat": 51.20031,
       "lng": 6.4602477,
-      "status": "In Arbeit",
-      "statusLabel": "Einfangversuch läuft",
+      "status": "Gelöst",
+      "statusLabel": "Zurück im Gehege",
       "responsible": "MAGS",
       "locationname": "Einkaufswagen",
       "images": [
